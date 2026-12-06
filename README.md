@@ -14,7 +14,6 @@
 - 自訂番茄鐘與休息提醒
 - 攝影機座位人物偵測與離席暫停
 - LED / OLED 表情與預錄語音鼓勵
-- 學習紀錄與直接語音互動（進階）
 
 ## System HW & SW Specifications
 
@@ -100,9 +99,6 @@ implementation plan, and privacy safeguards. Treat direct voice interaction
 and servo motion as optional extensions. Generate a PROPOSAL.md and README.md.
 ```
 
-## Project Proposal
-
-詳細計畫請參閱 [PROPOSAL.md](./PROPOSAL.md)。
 
 ## Planned Repository Structure
 
