@@ -4,8 +4,6 @@
 
 結合 Google AI Edge Gallery（Gemma4-E2B）與 **AMB82-Mini** 的桌上型學習陪伴機器人，提供 AI 課業問答、番茄鐘、離席偵測、學習計畫與互動提醒。
 
-> Project status: Proposal / Planning（計畫階段，尚未完成實作）
-
 ## Product Concept
 
 預計採用圓角白色桌上型外殼，搭配黑色表情面板、攝影機及喇叭，不配置移動輪組。產品概念圖片將於完成獨立成品圖後加入 `assets/`。
@@ -117,11 +115,5 @@ AI-Study-Buddy/
 └── agent/                  # 預計加入 Skill 與 HTTP Bridge
 ```
 
-## Development Notes
 
-目前為計畫階段。Phone 模型執行、Agent Skill 網路存取、AMB82 SDK 影像偵測與音訊介面均需實機驗證。若 Agent Skill 無法直接控制裝置，先使用網頁控制介面驗證 API。架構圖為設計規劃，不代表已完成實作。
-
-## Reference
-
-- [Teacher's AI-plush-giraffe example](https://github.com/rkuo2000/AI-plush-giraffe)
 - [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
