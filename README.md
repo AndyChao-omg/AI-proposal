@@ -2,6 +2,8 @@
 
 ## AI 智慧讀書陪伴機器人
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/897d8099-a76e-494a-9ae3-3a49f842cc9f" />
+
 結合 Google AI Edge Gallery（Gemma4-E2B）與 **AMB82-Mini** 的桌上型學習陪伴機器人，提供 AI 課業問答、番茄鐘、離席偵測、學習計畫與互動提醒。
 
 ## Product Concept
@@ -19,16 +21,7 @@
 
 ### System Block Diagram
 
-```mermaid
-flowchart LR
- P[Phone / Google AI Edge Gallery] <-->|Wi-Fi / HTTP JSON| A[AMB82-Mini]
- C[Camera] --> A
- M[Microphone 選配] --> A
- A --> L[LED / OLED]
- A --> S[Audio Interface / PAM8403 / Speaker]
- A <--> D[MicroSD]
- A -.-> V[Servo 選配]
-```
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/b35b7b51-a030-4cad-aecb-63cea9d0788d" />
 
 ### LLM + Agent
 
@@ -73,6 +66,9 @@ flowchart TD
  E --> S[Audio Playback]
  end
 ```
+## System Architecture Diagram
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/cf8754e3-333f-4a15-833a-92e728c484a6" />
 
 ## Example Interaction
 
