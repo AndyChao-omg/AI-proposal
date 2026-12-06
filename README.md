@@ -98,18 +98,3 @@ Design a semantic HTTP/JSON API, system block diagram, system architecture,
 implementation plan, and privacy safeguards. Treat direct voice interaction
 and servo motion as optional extensions. Generate a PROPOSAL.md and README.md.
 ```
-
-
-## Planned Repository Structure
-
-```text
-AI-Study-Buddy/
-├── README.md
-├── PROPOSAL.md
-├── assets/                 # 預計加入產品圖片
-├── firmware/               # 預計加入 AMB82 韌體
-└── agent/                  # 預計加入 Skill 與 HTTP Bridge
-```
-
-
-- [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
