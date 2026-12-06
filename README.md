@@ -47,27 +47,6 @@ Arduino IDE、AMB82 SDK、Google AI Edge Gallery、Gemma4-E2B、HTTP/JSON API。
 
 ## System Architecture Diagram
 
-```mermaid
-flowchart TD
- U[User] <-->|文字或語音| G
- subgraph P[Phone]
- G[Gemma4-E2B] --> Q[課業問答 / 學習規劃]
- G --> K[Study Buddy Agent Skill]
- K --> B[HTTP Bridge / 指令驗證]
- end
- B <-->|Wi-Fi / HTTP JSON| H
- subgraph A[AMB82-Mini]
- H[Robot Agent API] --> T[Timer State Machine]
- H --> C[Presence Detection]
- H --> E[Device Control]
- C --> T
- T --> E
- E --> L[LED / OLED]
- E --> S[Audio Playback]
- end
-```
-## System Architecture Diagram
-
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/cf8754e3-333f-4a15-833a-92e728c484a6" />
 
 ## Example Interaction
